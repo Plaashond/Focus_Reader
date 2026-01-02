@@ -1,6 +1,15 @@
 import tkinter as tk
-from ui.app import RSVPReaderApp
+import os
+from tkinter import PhotoImage
 
+# Inside your main setup
+
+from ui.app import RSVPReaderApp
+icon_path = os.path.join(os.path.dirname(__file__), 'assets', 'logo.png')
+if os.path.exists(icon_path):
+    icon = PhotoImage(file=icon_path)
+    root.iconphoto(False, icon)
+    
 if __name__ == "__main__":
     root = tk.Tk()
     

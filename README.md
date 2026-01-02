@@ -1,6 +1,6 @@
 # FocusReader
 
-FocusReader is a specialized Rapid Serial Visual Presentation (RSVP) application designed for speed reading. It allows users to read EPUB, HTML, and TXT files word-by-word at configurable speeds (WPM). It features "Optimal Recognition Point" (ORP) highlighting, automatic speed ramping, and stateful progress tracking.
+    FocusReader is a specialized Rapid Serial Visual Presentation (RSVP) application designed for speed reading. It allows users to read EPUB, HTML, and TXT files word-by-word at configurable speeds (WPM). It features "Optimal Recognition Point" (ORP) highlighting, automatic speed ramping, and stateful progress tracking.
 
 ## Features
 

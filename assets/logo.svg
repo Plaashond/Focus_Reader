@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="100" fill="#2E3440"/>
+  
+  <rect x="100" y="150" width="312" height="40" rx="10" fill="#4C566A"/>
+  <rect x="100" y="320" width="312" height="40" rx="10" fill="#4C566A"/>
+  
+  <text x="50%" y="53%" font-family="monospace" font-weight="bold" font-size="60" fill="#D8DEE9" text-anchor="middle" dominant-baseline="middle">
+    FOCUS-<tspan fill="#BF616A" font-weight="bold">R</tspan>EADER
+  </text>
+  
+  <path d="M 250 300 L 290 300" stroke="#BF616A" stroke-width="5" stroke-linecap="round"/>
+</svg>
