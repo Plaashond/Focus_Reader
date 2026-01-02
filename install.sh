@@ -39,14 +39,6 @@ else
     echo "Warning: requirements.txt not found!"
 fi
 
-# 5. Generate Logo (if it doesn't exist yet)
-if [ ! -f "assets/logo.png" ]; then
-    echo "Generating Logo..."
-    if [ -f "assets/generate_logo.py" ]; then
-        python assets/generate_logo.py
-    fi
-fi
-
 # 6. Create .desktop file for Ubuntu Dashboard
 echo "Creating Desktop Shortcut..."
 cat > "$DESKTOP_FILE" << EOF
