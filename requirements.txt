@@ -1,2 +1,4 @@
-ebooklib
-beautifulsoup4
+# Runtime dependencies, pinned to the versions this release was tested against.
+# Dev extras (pytest, ruff) live in pyproject.toml: pip install -e ".[dev]"
+EbookLib==0.20
+beautifulsoup4==4.14.3
